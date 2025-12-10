@@ -1,0 +1,24 @@
+{
+  "name": "dict-activity",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deviance22/dict-activity.git"
+  },
+  "author": "deviance22",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/deviance22/dict-activity/issues"
+  },
+  "homepage": "https://github.com/deviance22/dict-activity#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
